@@ -1,7 +1,5 @@
 // 3o set 2.2 askisi 1
-
 #include <stdio.h>
-#include <stdlib.h>
 
 // synartisi gia na metraei to megethos tou string
 int megethos_string(char *s) {
