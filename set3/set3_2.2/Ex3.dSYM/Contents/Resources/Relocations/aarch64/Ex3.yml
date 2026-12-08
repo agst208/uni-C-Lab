@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/agsto/Desktop/C lab/set3/set3_2.2/Ex3'
+relocations:     []
+...
